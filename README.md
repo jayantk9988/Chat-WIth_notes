@@ -1,4 +1,4 @@
-# 📚 Chat With Notes — Local PDF RAG Pipeline
+# 📚 Chat With Notes — Local PDF RAG Pipeline {V1.0}
 
 A lightweight, efficient Retrieval-Augmented Generation (RAG) system built with **LangChain**, **FAISS**, and **Groq**. This application extracts text from local PDF documents, generates vector embeddings once, persists them to disk, and uses Llama 3 on Groq to provide accurate answers based on document context.
 
